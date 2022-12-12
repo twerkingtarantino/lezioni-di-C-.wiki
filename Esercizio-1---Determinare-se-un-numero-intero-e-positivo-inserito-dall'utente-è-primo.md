@@ -6,4 +6,4 @@ L'acquisizione del numero dovrà essere gestita attraverso una struttura di cont
 
 Per determinare se il numero inserito è primo, si utilizzi una struttura di controllo ciclica seguita da un _if-else_ statement.
 
-[Codice sorgente](es1.cpp)
+[Codice sorgente](files/es1.cpp)
